@@ -8,7 +8,8 @@
     "strict": true,
     "noEmit": true,
     "lib": ["ES2022", "DOM"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "types": ["vite/client"]
   },
   "include": ["src", "vite.config.ts"]
 }
